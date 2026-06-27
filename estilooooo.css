@@ -1,0 +1,409 @@
+/*==================================================
+  GENERAL
+===================================================*/
+*{
+    box-sizing:border-box;
+}
+
+body {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.4em;
+    background-color: #FAFAFA; /* Fondo base claro */
+    color: #4A4A4A; /* Texto general gris suave */
+}
+
+.contenedor {
+    width: 980px;
+    margin: 0 auto;
+}
+
+/*==================================================
+  ENCABEZADO
+===================================================*/
+.encabezado { 
+    background: #FFFFFF; /* Fondo blanco */
+    overflow: hidden;
+    border-bottom: 1px solid #E0E0E0; /* Línea sutil */
+}
+
+.logo {
+    float: left;
+    position: relative;
+    top: 15px; 
+}
+
+.encabezado nav { 
+    float: right; 
+}
+
+.encabezado nav ul { 
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.encabezado nav ul li { 
+    display: inline-block;
+    margin-right: -4px;
+}
+
+.encabezado nav ul li a { 
+    display: block;
+    color: #7B1FA2; /* Lavanda para enlaces */
+    padding: 28px;
+    border-left: 1px solid #E0E0E0; /* Separador sutil */
+    text-decoration: none;
+    transition: background 0.3s ease; /* Suavizar hover */
+}
+
+/* Cambio de color en hover */
+.encabezado nav ul li a:hover { 
+    background: #F3E5F5; /* Lavanda muy claro al pasar el mouse */
+}
+
+/*==================================================
+  PRESENTACIÓN
+===================================================*/ 
+.presentacion {
+    /* Degradado radial suave: del centro crema a los bordes lavanda claro */
+    background: radial-gradient(circle at 25% 10%, #FFFDE7, #F3E5F5);
+    overflow: hidden;
+    border-bottom: 3px solid #7B1FA2; /* Línea lavanda acento */
+}  
+
+.introduccion-presentacion {
+    float: left;
+    width: 60%; /* Asegurar espacio */
+}
+
+.introduccion-presentacion h1 {
+    color: #333333; /* Texto oscuro pero no negro */
+    font-size: 2.625em;
+    text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.5); /* Sombra blanca sutil */
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+    line-height: 1.1em; /* Ajustado para mejor legibilidad */
+} 
+
+.introduccion-presentacion h1 span {
+    color: #7B1FA2; /* Color acento lavanda */
+    font-size: 0.38em;
+}
+
+/* Botón "Aprender más" - Estilo brillante y claro */
+a.aprender-mas {
+    font-size: 2.1875em;
+    border: 1px solid #4DB6AC; /* Borde menta */
+    padding: 20px 40px; /* Ajuste de padding */
+    display: block;
+    text-align: center;
+    margin: 10px 40px;
+    color: #FFFFFF; /* Texto blanco para contraste */
+    text-decoration: none;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2); /* Sombra texto suave */
+    border-radius: 50px; /* Bordes redondeados más femeninos */
+    
+    /* Degradado menta */
+    background: linear-gradient(to top, #4DB6AC, #B2DFDB);
+    
+    /* Sombras menta para efecto brillo */
+    box-shadow: 0 5px 0 0 #00897B,
+                0 0 25px 5px rgba(178, 223, 219, 0.7);
+    
+    transition: all 0.3s ease;
+} 
+
+a.aprender-mas:hover {
+    box-shadow: 0 0 10px 2px #00897B; /* Brillo menta oscuro en hover */
+    transform: translateY(2px); /* Efecto presión */
+}
+
+.presentacion img {
+    float: right;
+    position: relative;
+    top: 30px;
+    max-width: 35%; /* Asegurar que no empuje el texto */
+}
+
+/*==================================================
+  ACCESO RÁPIDO
+===================================================*/
+.acceso-rapido {
+    background: #FFFFFF; /* Fondo blanco */
+    overflow: hidden;
+    border-bottom: 3px solid #7B1FA2; /* Línea lavanda acento */
+    padding: 20px 0;
+}
+
+.acceso-rapido h2 {
+    color: #7B1FA2; /* Títulos lavanda */
+    font-size: 1.87em;
+    text-shadow: none; /* Quitar sombra fuerte */
+    text-align: center;
+    border-bottom: 3px solid #F3E5F5; /* Línea sutil lavanda */
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+}
+
+.acceso-rapido figure {
+    display: inline-block;
+    text-align: center;
+    width: 25%;
+    margin: 0 -4px 0 0;
+    padding: 0px;
+    vertical-align: top; /* Alinear arriba */
+}
+
+.acceso-rapido h3 {
+   font-size: 1.1875em;
+    margin-top: 9px;
+    margin-bottom: 20px; 
+}
+
+.acceso-rapido h3 a {
+    color: #4DB6AC; /* Enlaces menta */
+    text-shadow: none;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.acceso-rapido h3 a:hover {
+    text-decoration: underline;
+    color: #00897B;
+}
+
+/*==================================================
+  BLOQUE CONTENIDO
+===================================================*/
+.bloque-contenido {
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.bloque-contenido .contenedor {
+    display: table;
+}
+
+/* Artículos (Columna izquierda) */
+.articulos {
+    background: #FFFFFF; /* Fondo blanco */
+    display: table-cell;
+    padding-right: 30px;
+    width: 65%;
+}
+
+.articulos article {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #F3E5F5; /* Separador sutil */
+    padding-bottom: 20px;
+    overflow: hidden; /* Limpiar floats internos */
+}
+
+.articulos h2 {
+    color: #7B1FA2; /* Título principal lavanda */
+    font-size: 1.625em;
+    border-bottom: 3px solid #7B1FA2;
+    padding-bottom: 25px;
+    margin-bottom: 20px;
+}
+
+.articulos img {
+    float: left;
+    margin-right: 15px;
+    position: relative;
+    top: 5px;
+    border-radius: 8px; /* Bordes redondeados en imágenes */
+}
+
+.articulos article h1 {
+    font-size: 1.25em;
+    margin: 8px 0 8px 0;
+}
+
+.articulos article h1 a {
+    color: #4DB6AC; /* Títulos de artículo menta */
+    text-decoration: none;
+}
+
+.articulos article h1 a:hover {
+    text-decoration: underline;
+    color: #00897B;
+}
+
+.articulos article p {
+    margin: 0;
+    text-align: justify;
+    font-size: 0.875em;
+    color: #616161; /* Texto de artículo gris medio */
+}
+
+/* Complementario (Columna derecha) */
+.complementario {
+    background: #F9FBE7; /* Fondo crema muy suave */
+    width: 35%; 
+    display: table-cell; 
+    padding: 20px;
+    vertical-align: top;
+    border-radius: 10px; /* Bordes redondeados */
+}
+
+.complementario h2 {
+    font-size: 1.625em;
+    color: #7B1FA2; /* Título lavanda */
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.complementario ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.complementario ul li {
+    /* Asumiendo que icon.png es compatible, sino habría que cambiarlo */
+    background: url("imagen/icon.png") no-repeat left center;
+    padding-left: 30px; /* Más espacio para el icono */
+    margin-bottom: 12px;
+}
+
+.complementario ul li a {
+    color: #00897B; /* Enlaces menta oscuro */
+    text-decoration: none;
+    font-size: 0.95em;
+}
+
+.complementario ul li a:hover {
+    color: #7B1FA2; /* Cambia a lavanda en hover */
+    text-decoration: underline;
+}
+
+/*==================================================
+  SUSCRIPCIÓN
+===================================================*/
+.suscripcion {
+    overflow: hidden;
+    background: #E1F5FE; /* Fondo azul cielo muy claro (feminino) */
+    margin-top: 30PX;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.suscripcion h2 {
+    float: left;
+    font-size: 1.625em;
+    color: #01579B; /* Azul oscuro suave */
+    font-weight: normal;
+    margin: 0;
+    line-height: 50px; /* Centrar verticalmente con el form */
+}
+
+.suscripcion form {
+    float: right;
+    position: relative;
+    top: 5px;
+}
+
+.suscripcion form input {
+    border: 1px solid #81D4FA; /* Borde azul claro */
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+/* Botón Enviar Suscripción */
+.suscripcion form input[type="submit"] {
+    border: none;
+    padding: 10px 20px;
+    background: #4DB6AC; /* Fondo menta */
+    color: #FFFFFF; /* Texto blanco */
+    text-shadow: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 0 0 #00897B;
+    transition: background 0.3s ease;
+}
+
+.suscripcion form input[type="submit"]:hover {
+    background: #00897B; /* Menta oscuro en hover */
+}
+
+/*==================================================
+  PIE DE PÁGINA
+===================================================*/
+.piedepagina {
+    background: #FFFFFF; /* Fondo blanco */
+    padding: 30px 0;
+    border-top: 1px solid #E0E0E0;
+    margin-top: 30px;
+}
+
+.piedepagina .contenedor {
+    display: table;
+}
+
+.piedepagina small {
+    display: table-cell;
+    color: #757575; /* Texto copyright gris */
+    vertical-align: middle;
+}
+
+.piedepagina nav {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.piedepagina nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.piedepagina nav ul li {
+    display: inline-block;
+    padding-left: 15px;
+}
+
+.piedepagina nav ul li a {
+    color: #7B1FA2; /* Enlaces pie lavanda */
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.piedepagina nav ul li a:hover {
+    color: #00897B; /* Enlaces pie menta en hover */
+    text-decoration: underline;
+}
+
+/*==================================================
+  REDES SOCIALES (FIXED)
+===================================================*/
+.social {
+    position: fixed;
+    top: 30%;
+    right: 0;
+    z-index: 1000; /* Asegurar que esté encima */
+}
+
+.social a {
+    display: block;
+    margin-bottom: 6px; /* Un poco más de separación */
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.social a:hover {
+    opacity: 1;
+}
+
+.social img {
+    border-radius: 50%;
+    display: block;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+}
